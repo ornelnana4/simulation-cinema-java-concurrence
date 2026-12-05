@@ -1,4 +1,4 @@
-# Simulation d'un cinéma — TP3 CSR (M1 MIAGE)
+# Simulation d'un cinéma - TP3 CSR (M1 MIAGE)
 
 Simulation concurrente en Java d'un cinéma composé d'une **billetterie** et d'une **salle de projection**.
 Des **clients** (threads) achètent un billet puis regardent le film. Un **employé** (thread) gère le cycle de la salle.
